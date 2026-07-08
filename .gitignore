@@ -1,0 +1,4 @@
+# Ignore all JSON files except locomo10.json
+*.json
+!locomo10.json
+
