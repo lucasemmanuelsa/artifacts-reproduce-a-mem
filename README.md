@@ -22,8 +22,8 @@ This reproduction was conducted as part of a graduate-level research project at 
 ### Installation
 
 ```bash
-git clone https://github.com/WujiangXu/AgenticMemory.git
-cd AgenticMemory
+git clone https://github.com/lucasemmanuelsa/artifacts-reproduce-a-mem.git
+cd artifacts-reproduce-a-mem
 
 conda create -n myenv python=3.9
 conda init
