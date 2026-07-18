@@ -2,3 +2,8 @@
 *.json
 !locomo10.json
 
+# Allow JSON files inside k_sweep_results to be committed
+!k_sweep_results/
+!k_sweep_results/*.json
+!k_sweep_results/**/*.json
+
